@@ -22,8 +22,6 @@ Params.x0(4) = 0;
 % Params.x0(12)= 0.1;
 % Params.x0(13)= 0.1;
 
-
-
 %% PID Controls
 %% Attitude Controller
 options = simset('SrcWorkspace','current');
